@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PeopleDesk HRMS - Local Testing App</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/login.css">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <main id="login-view" class="login-shell">
+    <section class="login-brand">
+      <div class="brand-mark">P</div>
+      <div class="brand-name">PeopleDesk</div>
+      <p class="brand-tagline">A simpler way to manage your people.</p>
+      <div class="login-illustration" aria-hidden="true">
+        <div class="ill-card card-one"><span class="ill-dot"></span><span></span><span></span></div>
+        <div class="ill-card card-two"><div class="avatar-stack"><i></i><i></i><i></i></div><b>People first</b><small>Teams that work better</small></div>
+        <div class="ill-orbit"></div>
+      </div>
+      <p class="brand-foot">LOCAL QA PRACTICE ENVIRONMENT</p>
+    </section>
+    <section class="login-panel">
+      <form id="login-form" class="login-card">
+        <div class="eyebrow">WELCOME BACK</div>
+        <h1>Login</h1>
+        <p class="muted">Enter your credentials to access the HRMS.</p>
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" placeholder="Enter your username" autocomplete="username" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+        <div id="login-error" class="form-error" role="alert" aria-live="polite"></div>
+        <button class="primary-btn login-btn" type="submit">Login</button>
+        <div class="demo-credentials">
+          <b>Demo credentials</b>
+          <span>Username: <code>Admin</code></span>
+          <span>Password: <code>admin123</code></span>
+          <small>Employee (ESS) login: <code>john.smith</code> / <code>john123</code></small>
+        </div>
+        <p class="login-note">This is a locally hosted demo application created for Selenium practice.</p>
+      </form>
+    </section>
+  </main>
+
+  <div id="app-view" class="app-shell hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand"><div class="brand-mark small">P</div><span>PeopleDesk</span></div>
+      <div class="side-label">MAIN MENU</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a href="#/dashboard" class="nav-link active" data-route="dashboard"><span class="nav-icon">▦</span><span>Dashboard</span></a>
+        <a href="#/pim/viewPimModule" class="nav-link" data-route="pim"><span class="nav-icon">♙</span><span>PIM</span></a>
+        <a href="#/leave/viewLeaveList" class="nav-link" data-route="leave"><span class="nav-icon">◷</span><span>Leave</span></a>
+        <a href="#/admin/viewSystemUsers" class="nav-link" data-route="admin" data-admin-only><span class="nav-icon">⚙</span><span>Admin</span></a>
+        <a href="#/recruitment/viewCandidates" class="nav-link" data-route="recruitment" data-admin-only><span class="nav-icon">♧</span><span>Recruitment</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="side-label">ACCOUNT</div>
+        <button id="sidebar-logout" class="nav-link logout-link"><span class="nav-icon">↪</span><span>Logout</span></button>
+        <div class="sidebar-version">PeopleDesk QA Demo · v1.0</div>
+      </div>
+    </aside>
+
+    <section class="main-area">
+      <header class="topbar">
+        <button id="menu-toggle" class="icon-btn mobile-menu" aria-label="Toggle menu">☰</button>
+        <div class="breadcrumb"><span>PeopleDesk</span><span class="crumb-sep">/</span><b id="breadcrumb-current">Dashboard</b></div>
+        <div class="topbar-right">
+          <span class="environment-pill"><i></i> Local environment</span>
+          <button class="profile-button" id="profile-button" aria-label="User profile"><span class="profile-avatar" id="profile-avatar">A</span><span class="profile-name" id="profile-name">Admin</span><span>⌄</span></button>
+          <div class="profile-menu hidden" id="profile-menu"><button id="profile-view">My Profile</button><button id="reset-data">Reset Demo Data</button><hr><button id="profile-logout">Logout</button></div>
+        </div>
+      </header>
+
+      <main class="content" id="page-content">
+        <!-- JavaScript renders the selected module here. -->
+      </main>
+      <footer class="app-footer">PeopleDesk HRMS · Built for local functional testing</footer>
+    </section>
+  </div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

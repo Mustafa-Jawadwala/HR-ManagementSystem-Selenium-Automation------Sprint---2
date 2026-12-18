@@ -1,0 +1,53 @@
+/* Components added on top of the base design: filters, tabs, toasts, balances, details */
+.toolbar-filters{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.filter-select,.field textarea{border:1px solid #dfe5eb;border-radius:7px;background:#fff;color:var(--ink);outline:none;padding:9px 11px;font-size:11px}
+.field textarea{width:100%;font-size:12px;padding:10px;min-height:70px;resize:vertical;font-family:inherit}
+.field textarea:focus{border-color:#ed956f;box-shadow:0 0 0 3px #f0784518}
+.field.full{grid-column:1/-1}
+.field-hint{font-size:11px;color:var(--muted);margin-top:6px}
+.modal-body .form-error{margin-top:14px}
+.modal{max-height:92vh;display:flex;flex-direction:column}
+.modal-body{overflow-y:auto}
+
+.status.off{background:#eef1f4;color:#7a8794}
+.text-btn.danger{color:#c15b55}
+.text-btn:hover{text-decoration:underline}
+.secondary-btn:hover{background:#f7f9fb}
+
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:18px}
+.tab-btn{border:0;background:none;padding:11px 16px;font-weight:600;color:#7c8998;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab-btn.active{color:var(--orange-dark);border-bottom-color:var(--orange)}
+
+.balance-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.balance-card{border:1px solid var(--line);border-radius:8px;padding:14px;background:#fffdfb}
+.balance-card span{font-size:11px;color:#84919e}
+.balance-card b{display:block;font:800 24px Manrope;color:#344458;margin:6px 0 2px}
+.balance-card small{color:#9aa4ae;font-size:10px}
+.panel.spaced{margin-bottom:22px}
+
+.bar-list{display:grid;gap:13px}
+.bar-row{display:grid;grid-template-columns:120px 1fr 28px;gap:10px;align-items:center;font-size:11px;color:#687789}
+.bar-track{height:8px;background:#eef1f4;border-radius:8px;overflow:hidden}
+.bar-fill{height:100%;background:var(--orange);border-radius:8px}
+
+.detail-list{display:grid;grid-template-columns:140px 1fr;gap:11px 14px;margin:0;font-size:12px}
+.detail-list dt{color:#8b97a3;font-weight:600}
+.detail-list dd{margin:0;color:#34445a}
+
+.profile-menu{min-width:170px}
+.profile-menu button{display:block;width:100%}
+.profile-menu button:hover{background:#f7f9fb}
+.profile-menu hr{border:0;border-top:1px solid var(--line);margin:5px 0}
+
+.toast-root{position:fixed;right:20px;bottom:20px;z-index:30;display:grid;gap:10px}
+.toast{background:#24364b;color:#fff;padding:12px 16px;border-radius:8px;font-size:12px;box-shadow:0 12px 30px #14243555;border-left:4px solid var(--green);max-width:340px}
+.toast.error{border-left-color:#d25a52}
+
+@media(max-width:650px){
+  .balance-grid{grid-template-columns:1fr}
+  .bar-row{grid-template-columns:90px 1fr 24px}
+  .detail-list{grid-template-columns:1fr}
+  .toolbar-filters{width:100%}
+  .toolbar-filters .filter-select{flex:1}
+  .heading-actions{flex-wrap:wrap}
+}

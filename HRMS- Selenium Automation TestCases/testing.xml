@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite parallel="false" name="Suite">
+  <test name="Test">
+    <classes>
+      <class name="com.HR_Management_System.HR.LoginTest"/>
+      <class name="com.HR_Management_System.HR.DashboardTest"/>
+      <class name="com.HR_Management_System.HR.PIMTest"/>
+      <class name="com.HR_Management_System.HR.LeaveTest"/>
+      <class name="com.HR_Management_System.HR.AdminTest"/>
+      <class name="com.HR_Management_System.HR.RecruitmentTest"/>
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
